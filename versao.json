@@ -3,7 +3,7 @@
   "data": "2026-12-01",
   "instalador": "https://github.com/sergiofcostacorretor-jpg/gestor-pdv/raw/main/FCostaGestor-Instalador.exe",
   "html": "https://github.com/sergiofcostacorretor-jpg/gestor-pdv/raw/main/fcosta-gestor.html",
-  "sha256": "",
+  "sha256": "13a4a96d2322914c2ba5bc4dd6839a3375eb3e0d1471b0c06a69d247e2a9ed5c",
   "notas": [
     "Versão para qualquer negócio: nome, logo e cores do sistema em Cadastros → Dados da Loja"
   ]

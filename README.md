@@ -33,4 +33,4 @@ Feito por **FCOSTA Sistemas & Apps**.
 
 Configuração única: **Settings → Actions → General → Workflow permissions → Read and write permissions → Save**.
 
-Versão atual: <!--VER-->3.0.0<!--/VER--> · Conferência do instalador (SHA-256): <!--SHA--><!--/SHA-->
+Versão atual: <!--VER-->3.0.0<!--/VER--> · Conferência do instalador (SHA-256): <!--SHA-->13a4a96d2322914c2ba5bc4dd6839a3375eb3e0d1471b0c06a69d247e2a9ed5c<!--/SHA-->
