@@ -8,7 +8,7 @@ import sys, re, json, hashlib, datetime, pathlib
 RAIZ = pathlib.Path(__file__).resolve().parent
 HTML = RAIZ / "fcosta-gestor.html"
 EXE = RAIZ / "FCostaGestor-Instalador.exe"
-BASE = "https://github.com/fcosta-sistemas/gestor-pdv/raw/main/"
+BASE = "https://github.com/sergiofcostacorretor-jpg/gestor-pdv/raw/main/"
 
 def versao_do_html():
     m = re.search(r"const\s+APP_VERSAO\s*=\s*'(\d+\.\d+\.\d+)'", HTML.read_text(encoding="utf-8"))

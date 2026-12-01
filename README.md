@@ -20,10 +20,10 @@ Feito por **FCOSTA Sistemas & Apps**.
 
 ## Endereços (depois de ligar o GitHub Pages)
 
-- Download do caixa: https://fcosta-sistemas.github.io/gestor-pdv/
-- Loja: https://fcosta-sistemas.github.io/gestor-pdv/loja/?l=CODIGO-CURTO
-- Central: https://fcosta-sistemas.github.io/gestor-pdv/central/?l=CODIGO-CURTO
-- Exemplo: https://fcosta-sistemas.github.io/gestor-pdv/loja/?demo=1
+- Download do caixa: https://sergiofcostacorretor-jpg.github.io/gestor-pdv/
+- Loja: https://sergiofcostacorretor-jpg.github.io/gestor-pdv/loja/?l=CODIGO-CURTO
+- Central: https://sergiofcostacorretor-jpg.github.io/gestor-pdv/central/?l=CODIGO-CURTO
+- Exemplo: https://sergiofcostacorretor-jpg.github.io/gestor-pdv/loja/?demo=1
 
 ## Publicar uma melhoria do caixa
 
